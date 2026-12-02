@@ -1,16 +1,16 @@
 # [최신] 글로벌 IB 매크로 내러티브 & 수급 브리핑
-*최종 갱신 시각: 2026-12-02_0352* | *엔진: gemini-3.8-flash*
+*최종 갱신 시각: 2026-12-02_1800* | *엔진: gemini-3.8-flash*
 
 분석 본문 생성 대체 알림: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 4h7m17.215762555s. [links {
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 26.454576569s. [links {
   description: "Learn more about Gemini API quotas"
   url: "https://aistudio.google.com/docs/rate-limits"
 }
 , violations {
-  description: "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
+  description: "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
   quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
-  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
   quota_dimensions {
     key: "model"
     value: "gemini-3.8-flash"
@@ -19,10 +19,10 @@ Please retry in 4h7m17.215762555s. [links {
     key: "location"
     value: "global"
   }
-  quota_value: 20
+  quota_value: 5
 }
 , retry_delay {
-  seconds: 14837
+  seconds: 26
 }
 ]
 
