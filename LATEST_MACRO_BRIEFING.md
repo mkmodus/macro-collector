@@ -1,9 +1,19 @@
 # [최신] 글로벌 IB 매크로 내러티브 & 수급 브리핑
-*최종 갱신 시각: 2026-12-03_2159* | *엔진: models/gemini-2.5-flash-preview-tts*
+*최종 갱신 시각: 2026-12-04_1134* | *엔진: gemini-3.8-flash*
 
-분석 본문 생성 대체 알림: 400 The requested combination of response modalities (TEXT) is not supported by the model. models/gemini-2.5-flash-preview-tts accepts the following combination of response modalities:
-* AUDIO
+## 1. 글로벌 IB/전문가 핵심 메시지 (매크로 리딩방 동향)
 
+최근 글로벌 탑티어 IB 및 채권 명가들의 메시지는 **"연착륙(Soft-landing) 환상에 가려진 재정 리스크와 밸류에이션 피로감"**으로 요약됩니다.
 
-[수집 원문 요약]
-(수집된 외부 원문이 없습니다. 최근 글로벌 거시경제 컨센서스 기준으로 분석을 수행합니다.)
+*   **골드만삭스 (Goldman Sachs) – 미국 주식 & AI CapEx**
+    *   **대상 자산:** S&P 500, 빅테크(Hyperscalers) AI CapEx
+    *   **포지셔닝:** 단기 중립(Neutral) / 구조적 롱(Long)
+    *   **핵심 내러티브:** 빅테크의 2024~2025년 AI 설비투자(CapEx) 사이클은 지속될 것이나, 단기적으로 '투자 대비 수익화(Monetization)'에 대한 시장의 눈높이가 과도하게 높음. 매그니피센트 7 중심의 지수 견인력 약화를 경고하며, 동일가중(Equal-Weight) 지수 및 헬스케어 등 비주류 퀄리티 섹터로의 분산을 유도.
+*   **BofA (Michael Hartnett) – 글로벌 자산배분 & 채권**
+    *   **대상 자산:** 미 국채 10년물 금리, 원자재/현금
+    *   **포지셔닝:** 주식 전술적 숏(Short) / 채권 및 금(Gold) 롱(Long)
+    *   **핵심 내러티브:** "마지막 금리 인하에 팔아라(Sell the last rate cut)". 실업률 상승 등 경기 둔화 시그널이 명확해지는 시점에서 연준의 금리 인하는 호재가 아닌 '경기 침체(Hard Landing)'의 프록시로 전환될 위험 경고. 국채 10년물 금리가 4.40~4.50% 상단에 도달할 때마다 강력한 듀레이션 확대 권고.
+*   **PIMCO & 블랙록 (BlackRock) – 금리 커브 & 외환**
+    *   **대상 자산:** 미 국채 2s10s 커브, 달러 인덱스(DXY)
+    *   **포지셔닝:** 스티프너(Steepener: 2년물 매수/10년물 매도) / 달러 단기 롱(Long)
+    *   **핵심 내러티브:** 미 대선 국면에서 양당 모두 재정 적자 확대를 불가피하게 여김에 따라, 장기 국채 발행
