@@ -1,8 +1,22 @@
 # [최신] 글로벌 IB 매크로 내러티브 & 수급 브리핑
-*최종 갱신 시각: 2026-12-07_0409* | *엔진: models/gemini-2.5-flash-preview-tts*
+*최종 갱신 시각: 2026-12-07_2031* | *엔진: gemini-3.8-flash*
 
-분석 본문 생성 대체 알림: 400 The requested combination of response modalities (TEXT) is not supported by the model. models/gemini-2.5-flash-preview-tts accepts the following combination of response modalities:
-* AUDIO
+퀀트 헤지펀드 매크로 데스크 분석 보고서입니다. 최근 글로벌 거시경제 컨센서스, 프라임 브로커리지(PB) 자금 흐름, CFTC 선물 포지셔닝 데이터를 기반으로 작성되었습니다.
 
-[수집 원문 요약]
-(수집된 외부 원문이 없습니다. 최근 글로벌 거시경제 컨센서스 기준으로 분석을 수행합니다.)
+---
+
+### 1. 글로벌 IB/전문가 핵심 메시지 (매크로 리딩방 동향)
+
+*   **Goldman Sachs (골드만삭스)**
+    *   **대상 자산:** S&P 500 및 빅테크 AI CapEx
+    *   **포지셔닝:** **Bullish (롱)**
+    *   **유도 내러티브:** 'AI 무용론' 및 CapEx 과잉 논란을 일축. 하이퍼스케일러들의 잉여현금흐름(FCF)이 여전히 견고하며, AI 설비 투자는 2025~2026년 실질 생산성 향상(ROIC 반등)으로 전환될 것임을 강조. 단기 밸류에이션 부담에도 불구하고 미국 예외주의(US Exceptionalism)에 기반한 기술주 바이더딥(Buy-the-dip) 유도.
+*   **BofA (뱅크오브아메리카 - 마이클 하트넷)**
+    *   **대상 자산:** 미국 국채 10년물, 금(Gold), 원자재
+    *   **포지셔닝:** **Bearish on Duration (채권 숏) / Bullish on Real Assets (원자재 롱)**
+    *   **유도 내러티브:** 재정 적자 확대에 따른 '재정 지배(Fiscal Dominance)'와 관세 발 스티키(Sticky) 인플레이션 경고. "3B(Bonds, Bullion, Bread)" 중 채권을 제외한 실물 자산으로 헤지할 것을 권고. 미국 10년물 금리가 4.5%를 상회할 경우 주식 리스크 프리미엄(ERP) 훼손에 따른 위험자산 조정 내러티브 확산.
+*   **PIMCO (핌코) & BlackRock (블랙록)**
+    *   **대상 자산:** 미국 국채 수익률 곡선 (Yield Curve 2s10s)
+    *   **포지셔닝:** **Curve Steepener (단기채 롱 / 장기채 숏)**
+    *   **유도 내러티브:** 연준의 기준금리 인하 사이클은 유지되나 인하 폭은 제한적(Terminal Rate 3.5~3.75% 수준)일 것. 반면 장기물은 대규모 국채 발행 부담(기간 프리미엄 확대)으로 금리 하락이 제한적이라 판단, 일드커브 스티프닝 포지션 유도.
+*   **Morgan Stanley (
