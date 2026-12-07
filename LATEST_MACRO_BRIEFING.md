@@ -1,24 +1,8 @@
 # [최신] 글로벌 IB 매크로 내러티브 & 수급 브리핑
-*최종 갱신 시각: 2026-12-04_1541* | *엔진: gemini-3.8-flash*
+*최종 갱신 시각: 2026-12-07_0409* | *엔진: models/gemini-2.5-flash-preview-tts*
 
-**퀀트 매크로 리서치 데스크 모닝 인텔리전스 브리프**  
-**수신:** 포트폴리오 매니저(PM) 및 멀티에셋 운용역  
-**발신:** 시니어 매크로 애널리스트  
-**일자:** 2024년 4분기 기준 글로벌 매크로 컨센서스 기반  
+분석 본문 생성 대체 알림: 400 The requested combination of response modalities (TEXT) is not supported by the model. models/gemini-2.5-flash-preview-tts accepts the following combination of response modalities:
+* AUDIO
 
----
-
-### 1. 글로벌 IB/전문가 핵심 메시지 (매크로 리딩방 동향)
-
-*   **Bank of America (BofA - Michael Hartnett 전략팀)**
-    *   **대상 자산:** 미 국채 10년물 금리 및 글로벌 주식(S&P 500, MSCI EM)
-    *   **포지셔닝:** **Tactical Short (주식) / Long (단기 현금 및 원자재)**
-    *   **유도 내러티브:** "미 국채 10년물 금리가 4.4~4.5%를 상회할 경우 자산군 간 리밸런싱 트리거 발동." 미국 재정적자 확대에 따른 기간 프리미엄(Term Premium) 리프라이싱 위험을 경고하며, AI 버블 피로감과 맞물려 주식 위험 프리미엄(ERP)이 20년 래 최저 수준임을 강조. 자금의 주식 이탈 및 머니마켓펀드(MMF) 안착 유도.
-*   **Goldman Sachs (David Kostin & FICC 데스크)**
-    *   **대상 자산:** AI 인프라 CapEx 및 미국 초대형 메가캡(Mega-cap Tech)
-    *   **포지셔닝:** **Structural Long (선택적 롱)**
-    *   **유도 내러티브:** "CapEx 사이클의 회의론은 과도하다." 하이퍼스케일러들의 잉여현금흐름(FCF) 대비 자본지출 비중은 과거 닷컴 버블 수준에 미치지 못하며, 경기 침체 없는 '비착륙(No-landing)' 시나리오를 주장. 단기 변동성은 매수 기회로 활용하되, 단순 소프트웨어보다는 전력망, 원전, 구리 등 물리적 인프라 밸류체인으로의 전환을 권고.
-*   **PIMCO (Dan Ivascyn 등)**
-    *   **대상 자산:** 미 국채 커브(2Y/10Y Steepener) 및 고등급 크레딧(IG)
-    *   **포지셔닝:** **Long Duration (금리 급등 시 분할 매수) / Steepener Long**
-    *   **유도 내러티브:** "시장 금리의 과도한 매파적 오버슈팅." 연준의 인하 사이클 방향성은 불변하며, 채권 금리가 4.3% 이상으로 상승할 때마다 강력한 듀레이션 락인(Lock-in) 수요가 대기 중임을 시사. 커브
+[수집 원문 요약]
+(수집된 외부 원문이 없습니다. 최근 글로벌 거시경제 컨센서스 기준으로 분석을 수행합니다.)
