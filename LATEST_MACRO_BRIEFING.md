@@ -1,29 +1,8 @@
 # [최신] 글로벌 IB 매크로 내러티브 & 수급 브리핑
-*최종 갱신 시각: 2026-12-09_2202* | *엔진: gemini-3.8-flash*
+*최종 갱신 시각: 2026-12-10_1113* | *엔진: models/gemini-2.5-flash-preview-tts*
 
-퀀트 헤지펀드 매크로 데스크에서 최근 글로벌 IB 및 전략가들의 핵심 플로우와 수급 데이터를 바탕으로 작성한 정밀 매크로 인텔리전스 브리핑입니다.
+분석 본문 생성 대체 알림: 400 The requested combination of response modalities (TEXT) is not supported by the model. models/gemini-2.5-flash-preview-tts accepts the following combination of response modalities:
+* AUDIO
 
----
-
-### 1. 글로벌 IB/전문가 핵심 메시지 (매크로 리딩방 동향)
-
-*   **골드만삭스 (Goldman Sachs) | S&P 500 & AI CapEx (Tactical Bullish)**
-    *   **포지셔닝:** Big Tech 중심의 Tactical Long, AI 밸류체인(전력 인프라, 하이퍼스케일러) 비중 확대.
-    *   **유도 내러티브:** "AI CapEx 버블론은 시기상조." 빅테크의 잉여현금흐름(FCF) 대비 자본지출 비율은 2000년 닷컴버블 정점의 절반 수준에 불과하며, 실적 기반의 펀더멘털 랠리가 유효함을 강조하여 기관 매수세를 지탱하려는 목적.
-*   **뱅크오브아메리카 (BofA - Michael Hartnett) | 미 국채 10년물 & 원자재 (Bearish on Bonds, Long '3B')**
-    *   **포지셔닝:** 미국채 숏(금리 상방 오픈), 현금(Cash) 및 원자재(Commodities) 롱.
-    *   **유도 내러티브:** 미국의 지속 불가능한 재정 적자와 부채 발행 확대로 인해 'No Landing(무착륙)'과 인플레이션 재가속 리스크 제기. 미 국채 10년물 금리가 4.50~4.75%를 터치할 가능성을 경고하며 '채권 매도 → 실물자산/원자재 분산' 유도.
-*   **JP모건 (JPMorgan) | 글로벌 FX(달러 인덱스) & 매크로 익스포저 (Defensive)**
-    *   **포지셔닝:** USD Bullish (달러 롱), 고밸류에이션 주식 언더웨이트.
-    *   **유도 내러티브:** 주요국(ECB, BOJ) 간의 통화정책 다이버전스와 미국 경제의 상대적 예외주의(US Exceptionalism)를 부각. 'Higher-for-Longer(고금리 장기화)'에 따른 하반기 크레딧 스프레드 확대 및 소비 둔화 리스크를 강조해 시장의 방어적 포지셔닝을 유도.
-*   **핌코 (PIMCO) | 단기/중기 채권 듀레이션 (Neutral to Bullish)**
-    *   **포지셔닝:** 커브 스티프너(2Y/10Y Steepener) 및 5년 전후 중기채 롱.
-    *   **유도 내러티브:** 연준의 추가 금리 인상 가능성은 극히 제한적이며, 장기채의 기간 프리미엄(Term Premium) 리스크를 피해 실질 수익률이 매력적인 중기 듀레이션을 확보하라는 메시지 전달.
-
----
-
-### 2. 포지셔닝 괴리도 및 시그널 분석
-
-*   **언론 내러티브 vs. 실제 퀀트/수급 데이터 간 괴리:**
-    *   *언론 환경:* "AI 고점론", "미국 재정 적자 위기", "스태그플레이션 공포" 등 헤드라인 뉴스 중심의 위험 회피 심리 유포.
-    *   *실제 수급 플로우:* Systematic CTA(추세추
+[수집 원문 요약]
+(수집된 외부 원문이 없습니다. 최근 글로벌 거시경제 컨센서스 기준으로 분석을 수행합니다.)
